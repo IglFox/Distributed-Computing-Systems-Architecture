@@ -1,0 +1,22 @@
+{
+	"system" : {
+		"platform" : "linux64",
+		"os_name" : "Debian GNU/Linux",
+		"os_version" : "13"
+	},
+	"error" : {
+		"executable" : "quartus",
+		"comment" : "not_applicable",
+		"error_message" : "Segment Violation at 0x8",
+		"source_file" : "unknown",
+		"line" : "0",
+		"stack_trace" : "\t0x7f1bcbaa4437: QtGui.so.4 + 0x2a4437 (_ZNK14QWidgetPrivate13mapFromGlobalERK6QPoint + 0x17)\n\t0x7f1bd0feb300:\n",
+		"subsystem" : "unknown"
+	},
+	"quartus" : {
+		"quartus_bits" : "64",
+		"version" : "15.0.0",
+		"build" : "145",
+		"edition" : "Web Edition"
+	}
+}

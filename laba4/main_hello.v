@@ -36,8 +36,8 @@ module main_hello
     );
 
     shift_reg #(
-        .WIDTH(4),
-        .DEPTH(6)
+        .DATA_SIZE(4),
+        .SEG_COUNT(6)
     ) sreg_inst (
         .clk    (clk_lw),
         .reset  (reset),

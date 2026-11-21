@@ -47,7 +47,6 @@ module main_hello_tb;
     initial
     begin
         reset   = 1'b0;
-        data_in = 4'd0;
 
         #(T);
         reset = 1'b1;
@@ -60,7 +59,16 @@ module main_hello_tb;
         for (i = 0; i <= 11; i = i + 1)
         begin
             @(negedge clk_1hz);
-            data_in = i[3:0];
+	    if (!((i == 3) || (i == 9))) 
+	    begin
+            	data_in = i[3:0];
+            end else if (i == 3)
+	    begin
+		data_in = 2;
+            end else 
+            begin
+                data_in = 1;
+            end
         end
 
         @(negedge clk_1hz);

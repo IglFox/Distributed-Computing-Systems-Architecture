@@ -1,0 +1,250 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+d/afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba3
+vcoder
+!s110 1794052705
+!i10b 1
+!s100 DY15Me;OBbbKk5Lf_DU2m1
+Id^D6;Hc_oH0]hU>4FkoLA3
+Z0 V`JN@9S9cnhjKRR_L]QIcM3
+Z1 d/afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba4
+Z2 w1794048588
+8/afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba4/coder.v
+F/afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba4/coder.v
+L0 1
+Z3 OV;L;10.3d;59
+r1
+!s85 0
+31
+!s108 1794052705.370774
+!s107 /afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba4/coder.v|
+!s90 -reportprogress|300|-work|work|-stats=none|/afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba4/coder.v|
+!i113 1
+Z4 o-work work
+vcoder_hello
+Z5 !s110 1794052787
+!i10b 1
+!s100 _QjFo3V7VOJf=a7UcI]<60
+Id3PQPe[Uba2kaCa7Zl4`A0
+R0
+R1
+w1794052196
+8/afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba4/coder_hello.v
+F/afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba4/coder_hello.v
+L0 1
+R3
+r1
+!s85 0
+31
+!s108 1794052787.341956
+!s107 /afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba4/coder_hello.v|
+!s90 -reportprogress|300|-work|work|-stats=none|/afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba4/coder_hello.v|
+!i113 1
+R4
+vcoder_hello_tb
+!s110 1794052706
+!i10b 1
+!s100 2UmkzHX@n_cMS@[1ledg[3
+I6KAYBbBj]KE<6nCT>Tfn92
+R0
+R1
+R2
+8/afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba4/coder_hello_tb.v
+F/afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba4/coder_hello_tb.v
+L0 3
+R3
+r1
+!s85 0
+31
+!s108 1794052706.288748
+!s107 /afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba4/coder_hello_tb.v|
+!s90 -reportprogress|300|-work|work|-stats=none|/afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba4/coder_hello_tb.v|
+!i113 1
+R4
+vcoder_tb
+Z6 !s110 1794052707
+!i10b 1
+!s100 bCaalfH^1;742GKSgX1j^1
+IzU7;Wk7RQBf<hXOAZ?XkA1
+R0
+R1
+R2
+8/afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba4/coder_tb.v
+F/afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba4/coder_tb.v
+L0 3
+R3
+r1
+!s85 0
+31
+!s108 1794052707.083265
+!s107 /afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba4/coder_tb.v|
+!s90 -reportprogress|300|-work|work|-stats=none|/afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba4/coder_tb.v|
+!i113 1
+R4
+vcount_div2
+R6
+!i10b 1
+!s100 _KXYJUPgV2OjUUnbY><9V1
+Im2GM@4G=cK>]d1e[9_3>;1
+R0
+R1
+R2
+8/afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba4/count_div2.v
+F/afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba4/count_div2.v
+L0 1
+R3
+r1
+!s85 0
+31
+!s108 1794052707.640412
+!s107 /afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba4/count_div2.v|
+!s90 -reportprogress|300|-work|work|-stats=none|/afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba4/count_div2.v|
+!i113 1
+R4
+vcount_div2_tb
+Z7 !s110 1794052708
+!i10b 1
+!s100 Jj[6_bn6[mm6CY@S7=Z?U1
+InihObzENfeYWVIlQ>?PC20
+R0
+R1
+w1794048589
+8/afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba4/count_div2_tb.v
+F/afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba4/count_div2_tb.v
+L0 3
+R3
+r1
+!s85 0
+31
+!s108 1794052708.114709
+!s107 /afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba4/count_div2_tb.v|
+!s90 -reportprogress|300|-work|work|-stats=none|/afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba4/count_div2_tb.v|
+!i113 1
+R4
+vmain
+R7
+!i10b 1
+!s100 8Qnn1YP@SoI1k9zP2CEgf0
+I3<:^N1oWR0G6ne8A@_Mch3
+R0
+R1
+w1794051341
+8/afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba4/main.v
+F/afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba4/main.v
+L0 1
+R3
+r1
+!s85 0
+31
+!s108 1794052708.519175
+!s107 /afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba4/main.v|
+!s90 -reportprogress|300|-work|work|-stats=none|/afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba4/main.v|
+!i113 1
+R4
+vmain_hello
+!s110 1794052709
+!i10b 1
+!s100 n@Tjc08CJ[IHPagS6Yk891
+IPFiM1e4<@ZP;VNjDN^d7<1
+R0
+R1
+w1794051374
+8/afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba4/main_hello.v
+F/afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba4/main_hello.v
+L0 1
+R3
+r1
+!s85 0
+31
+!s108 1794052708.967945
+!s107 /afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba4/main_hello.v|
+!s90 -reportprogress|300|-work|work|-stats=none|/afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba4/main_hello.v|
+!i113 1
+R4
+vmain_hello_tb
+R5
+!i10b 1
+!s100 mT8kHfdLam0j<9QDLnl201
+I18DlP=UH_jZakDOIFGo0T1
+R0
+R1
+w1794052759
+8/afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba4/main_hello_tb.v
+F/afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba4/main_hello_tb.v
+L0 3
+R3
+r1
+!s85 0
+31
+!s108 1794052787.799120
+!s107 /afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba4/main_hello_tb.v|
+!s90 -reportprogress|300|-work|work|-stats=none|/afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba4/main_hello_tb.v|
+!i113 1
+R4
+vmain_tb
+Z8 !s110 1794052710
+!i10b 1
+!s100 ::W8D_[EGXS2^0R;6l6Xa3
+Ig9hTfb^lB[>^:Dbo:JK[Y2
+R0
+R1
+Z9 w1794051108
+8/afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba4/main_tb.v
+F/afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba4/main_tb.v
+L0 3
+R3
+r1
+!s85 0
+31
+!s108 1794052709.934535
+!s107 /afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba4/main_tb.v|
+!s90 -reportprogress|300|-work|work|-stats=none|/afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba4/main_tb.v|
+!i113 1
+R4
+vshift_reg
+R8
+!i10b 1
+!s100 6j^M`=;9=?z3@MTf<94nU0
+IKR[fj;Mel96=AA@clFbSd0
+R0
+R1
+R9
+8/afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba4/shift_reg.v
+F/afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba4/shift_reg.v
+L0 1
+R3
+r1
+!s85 0
+31
+!s108 1794052710.446777
+!s107 /afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba4/shift_reg.v|
+!s90 -reportprogress|300|-work|work|-stats=none|/afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba4/shift_reg.v|
+!i113 1
+R4
+vshift_reg_tb
+R8
+!i10b 1
+!s100 Oi@>D2a8S]NPdlXgIa8C73
+In5i^2>2zjmh[]>c<[BQFY1
+R0
+R1
+R9
+8/afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba4/shift_reg_tb.v
+F/afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba4/shift_reg_tb.v
+L0 3
+R3
+r1
+!s85 0
+31
+!s108 1794052710.891652
+!s107 /afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba4/shift_reg_tb.v|
+!s90 -reportprogress|300|-work|work|-stats=none|/afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba4/shift_reg_tb.v|
+!i113 1
+R4
