@@ -15,7 +15,6 @@ module main
     output wire [6:0] hex3,
     output wire [6:0] hex4,
     output wire [6:0] hex5,
-    output wire [9:0] ledr,
     output wire       clk_slow
 );
 
@@ -44,28 +43,21 @@ module main
 
     coder dec_out (
         .data ({1'b0, fsm_out}),
-        .seg  (hex0)
+        .seg  (hex2)
     );
 
     coder dec_b (
         .data ({1'b0, b}),
-        .seg  (hex2)
+        .seg  (hex4)
     );
 
     coder dec_a (
         .data ({1'b0, a}),
-        .seg  (hex4)
+        .seg  (hex0)
     );
 
     assign hex1 = 7'b1111111;
     assign hex3 = 7'b1111111;
     assign hex5 = 7'b1111111;
-
-    assign ledr[0]   = clk_lw;
-    assign ledr[3:1] = fsm_out;
-    assign ledr[6:4] = a;
-    assign ledr[7]   = 1'b0;
-    assign ledr[8]   = flag;
-    assign ledr[9]   = reset;
 
 endmodule

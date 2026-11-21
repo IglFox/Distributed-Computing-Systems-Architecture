@@ -1,0 +1,9 @@
+
+State Machine - |main|moore_lab:fsm|state
+Name state.Fin state.B_out state.A_out state.Flag_read state.Weit state.Res 
+state.Res 0 0 0 0 0 0 
+state.Weit 0 0 0 0 1 1 
+state.Flag_read 0 0 0 1 0 1 
+state.A_out 0 0 1 0 0 1 
+state.B_out 0 1 0 0 0 1 
+state.Fin 1 0 0 0 0 1 

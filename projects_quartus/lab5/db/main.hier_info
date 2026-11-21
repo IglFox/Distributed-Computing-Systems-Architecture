@@ -1,0 +1,175 @@
+|main
+clk => clk.IN1
+reset => reset.IN1
+flag => flag.IN1
+a[0] => a[0].IN2
+a[1] => a[1].IN2
+a[2] => a[2].IN2
+b[0] => b[0].IN2
+b[1] => b[1].IN2
+b[2] => b[2].IN2
+hex0[0] << coder:dec_a.seg
+hex0[1] << coder:dec_a.seg
+hex0[2] << coder:dec_a.seg
+hex0[3] << coder:dec_a.seg
+hex0[4] << coder:dec_a.seg
+hex0[5] << coder:dec_a.seg
+hex0[6] << coder:dec_a.seg
+hex1[0] << <VCC>
+hex1[1] << <VCC>
+hex1[2] << <VCC>
+hex1[3] << <VCC>
+hex1[4] << <VCC>
+hex1[5] << <VCC>
+hex1[6] << <VCC>
+hex2[0] << coder:dec_out.seg
+hex2[1] << coder:dec_out.seg
+hex2[2] << coder:dec_out.seg
+hex2[3] << coder:dec_out.seg
+hex2[4] << coder:dec_out.seg
+hex2[5] << coder:dec_out.seg
+hex2[6] << coder:dec_out.seg
+hex3[0] << <VCC>
+hex3[1] << <VCC>
+hex3[2] << <VCC>
+hex3[3] << <VCC>
+hex3[4] << <VCC>
+hex3[5] << <VCC>
+hex3[6] << <VCC>
+hex4[0] << coder:dec_b.seg
+hex4[1] << coder:dec_b.seg
+hex4[2] << coder:dec_b.seg
+hex4[3] << coder:dec_b.seg
+hex4[4] << coder:dec_b.seg
+hex4[5] << coder:dec_b.seg
+hex4[6] << coder:dec_b.seg
+hex5[0] << <VCC>
+hex5[1] << <VCC>
+hex5[2] << <VCC>
+hex5[3] << <VCC>
+hex5[4] << <VCC>
+hex5[5] << <VCC>
+hex5[6] << <VCC>
+clk_slow << clk_lw.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|count_div2:div
+clk => sync~reg0.CLK
+clk => cnt[0].CLK
+clk => cnt[1].CLK
+clk => cnt[2].CLK
+clk => cnt[3].CLK
+clk => cnt[4].CLK
+clk => cnt[5].CLK
+clk => cnt[6].CLK
+clk => cnt[7].CLK
+clk => cnt[8].CLK
+clk => cnt[9].CLK
+clk => cnt[10].CLK
+clk => cnt[11].CLK
+clk => cnt[12].CLK
+clk => cnt[13].CLK
+clk => cnt[14].CLK
+clk => cnt[15].CLK
+clk => cnt[16].CLK
+clk => cnt[17].CLK
+clk => cnt[18].CLK
+clk => cnt[19].CLK
+clk => cnt[20].CLK
+clk => cnt[21].CLK
+clk => cnt[22].CLK
+clk => cnt[23].CLK
+clk => cnt[24].CLK
+clk => cnt[25].CLK
+sync <= sync~reg0.DB_MAX_OUTPUT_PORT_TYPE
+q[0] <= cnt[0].DB_MAX_OUTPUT_PORT_TYPE
+q[1] <= cnt[1].DB_MAX_OUTPUT_PORT_TYPE
+q[2] <= cnt[2].DB_MAX_OUTPUT_PORT_TYPE
+q[3] <= cnt[3].DB_MAX_OUTPUT_PORT_TYPE
+q[4] <= cnt[4].DB_MAX_OUTPUT_PORT_TYPE
+q[5] <= cnt[5].DB_MAX_OUTPUT_PORT_TYPE
+q[6] <= cnt[6].DB_MAX_OUTPUT_PORT_TYPE
+q[7] <= cnt[7].DB_MAX_OUTPUT_PORT_TYPE
+q[8] <= cnt[8].DB_MAX_OUTPUT_PORT_TYPE
+q[9] <= cnt[9].DB_MAX_OUTPUT_PORT_TYPE
+q[10] <= cnt[10].DB_MAX_OUTPUT_PORT_TYPE
+q[11] <= cnt[11].DB_MAX_OUTPUT_PORT_TYPE
+q[12] <= cnt[12].DB_MAX_OUTPUT_PORT_TYPE
+q[13] <= cnt[13].DB_MAX_OUTPUT_PORT_TYPE
+q[14] <= cnt[14].DB_MAX_OUTPUT_PORT_TYPE
+q[15] <= cnt[15].DB_MAX_OUTPUT_PORT_TYPE
+q[16] <= cnt[16].DB_MAX_OUTPUT_PORT_TYPE
+q[17] <= cnt[17].DB_MAX_OUTPUT_PORT_TYPE
+q[18] <= cnt[18].DB_MAX_OUTPUT_PORT_TYPE
+q[19] <= cnt[19].DB_MAX_OUTPUT_PORT_TYPE
+q[20] <= cnt[20].DB_MAX_OUTPUT_PORT_TYPE
+q[21] <= cnt[21].DB_MAX_OUTPUT_PORT_TYPE
+q[22] <= cnt[22].DB_MAX_OUTPUT_PORT_TYPE
+q[23] <= cnt[23].DB_MAX_OUTPUT_PORT_TYPE
+q[24] <= cnt[24].DB_MAX_OUTPUT_PORT_TYPE
+q[25] <= cnt[25].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|moore_lab:fsm
+clk => out[0]~reg0.CLK
+clk => out[1]~reg0.CLK
+clk => out[2]~reg0.CLK
+clk => cnt[0].CLK
+clk => cnt[1].CLK
+clk => state~7.DATAIN
+flag => Selector4.IN5
+flag => Selector3.IN2
+reset => state~9.DATAIN
+a[0] => Selector10.IN3
+a[1] => Selector9.IN3
+a[2] => Selector8.IN3
+b[0] => Selector10.IN4
+b[1] => Selector9.IN4
+b[2] => Selector8.IN4
+out[0] <= out[0]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out[1]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+out[2] <= out[2]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|coder:dec_out
+data[0] => Decoder0.IN3
+data[1] => Decoder0.IN2
+data[2] => Decoder0.IN1
+data[3] => Decoder0.IN0
+seg[0] <= WideOr6.DB_MAX_OUTPUT_PORT_TYPE
+seg[1] <= WideOr5.DB_MAX_OUTPUT_PORT_TYPE
+seg[2] <= WideOr4.DB_MAX_OUTPUT_PORT_TYPE
+seg[3] <= WideOr3.DB_MAX_OUTPUT_PORT_TYPE
+seg[4] <= WideOr2.DB_MAX_OUTPUT_PORT_TYPE
+seg[5] <= WideOr1.DB_MAX_OUTPUT_PORT_TYPE
+seg[6] <= WideOr0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|coder:dec_b
+data[0] => Decoder0.IN3
+data[1] => Decoder0.IN2
+data[2] => Decoder0.IN1
+data[3] => Decoder0.IN0
+seg[0] <= WideOr6.DB_MAX_OUTPUT_PORT_TYPE
+seg[1] <= WideOr5.DB_MAX_OUTPUT_PORT_TYPE
+seg[2] <= WideOr4.DB_MAX_OUTPUT_PORT_TYPE
+seg[3] <= WideOr3.DB_MAX_OUTPUT_PORT_TYPE
+seg[4] <= WideOr2.DB_MAX_OUTPUT_PORT_TYPE
+seg[5] <= WideOr1.DB_MAX_OUTPUT_PORT_TYPE
+seg[6] <= WideOr0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main|coder:dec_a
+data[0] => Decoder0.IN3
+data[1] => Decoder0.IN2
+data[2] => Decoder0.IN1
+data[3] => Decoder0.IN0
+seg[0] <= WideOr6.DB_MAX_OUTPUT_PORT_TYPE
+seg[1] <= WideOr5.DB_MAX_OUTPUT_PORT_TYPE
+seg[2] <= WideOr4.DB_MAX_OUTPUT_PORT_TYPE
+seg[3] <= WideOr3.DB_MAX_OUTPUT_PORT_TYPE
+seg[4] <= WideOr2.DB_MAX_OUTPUT_PORT_TYPE
+seg[5] <= WideOr1.DB_MAX_OUTPUT_PORT_TYPE
+seg[6] <= WideOr0.DB_MAX_OUTPUT_PORT_TYPE
+
+

@@ -21,7 +21,13 @@ module moore_lab_tb;
     );
 
     initial clk = 1'b0;
-    always #(T / 2) clk = ~clk;
+    always 
+    begin
+       clk = 1'b0;
+       #(T / 2);
+       clk = 1'b1;
+       #(T / 2);
+    end
 
     initial
     begin

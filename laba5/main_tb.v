@@ -18,7 +18,6 @@ module main_tb;
     wire [6:0] hex3;
     wire [6:0] hex4;
     wire [6:0] hex5;
-    wire [9:0] ledr;
     wire       clk_slow;
 
     main #(
@@ -36,7 +35,6 @@ module main_tb;
         .hex3    (hex3),
         .hex4    (hex4),
         .hex5    (hex5),
-        .ledr    (ledr),
         .clk_slow(clk_slow)
     );
 

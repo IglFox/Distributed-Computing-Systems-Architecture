@@ -1,0 +1,57 @@
+/afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba5/moore_lab.v {1 {vlog -work work -stats=none /afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba5/moore_lab.v
+Model Technology ModelSim ALTERA vlog 10.3d Compiler 2014.10 Oct  7 2014
+-- Compiling module moore_lab
+
+Top level modules:
+	moore_lab
+
+} {} {}} /afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba5/moore_lab_tb.v {1 {vlog -work work -stats=none /afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba5/moore_lab_tb.v
+Model Technology ModelSim ALTERA vlog 10.3d Compiler 2014.10 Oct  7 2014
+-- Compiling module moore_lab_tb
+
+Top level modules:
+	moore_lab_tb
+
+} {} {}} /afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba5/main.v {1 {vlog -work work -stats=none /afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba5/main.v
+Model Technology ModelSim ALTERA vlog 10.3d Compiler 2014.10 Oct  7 2014
+-- Compiling module main
+
+Top level modules:
+	main
+
+} {} {}} /afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba5/coder.v {1 {vlog -work work -stats=none /afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba5/coder.v
+Model Technology ModelSim ALTERA vlog 10.3d Compiler 2014.10 Oct  7 2014
+-- Compiling module coder
+
+Top level modules:
+	coder
+
+} {} {}} /afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba5/count_div2.v {1 {vlog -work work -stats=none /afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba5/count_div2.v
+Model Technology ModelSim ALTERA vlog 10.3d Compiler 2014.10 Oct  7 2014
+-- Compiling module count_div2
+
+Top level modules:
+	count_div2
+
+} {} {}} /afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba5/main_tb.v {1 {vlog -work work -stats=none /afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba5/main_tb.v
+Model Technology ModelSim ALTERA vlog 10.3d Compiler 2014.10 Oct  7 2014
+-- Compiling module main_tb
+
+Top level modules:
+	main_tb
+
+} {} {}} /afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba5/count_div2_tb.v {1 {vlog -work work -stats=none /afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba5/count_div2_tb.v
+Model Technology ModelSim ALTERA vlog 10.3d Compiler 2014.10 Oct  7 2014
+-- Compiling module count_div2_tb
+
+Top level modules:
+	count_div2_tb
+
+} {} {}} /afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba5/coder_tb.v {1 {vlog -work work -stats=none /afs/dcti.sut.ru/homes/students/ikpi43/ikpi43n08/ADCS/laba5/coder_tb.v
+Model Technology ModelSim ALTERA vlog 10.3d Compiler 2014.10 Oct  7 2014
+-- Compiling module coder_tb
+
+Top level modules:
+	coder_tb
+
+} {} {}}
