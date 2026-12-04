@@ -1,0 +1,64 @@
+C:/Users/antma/DCSA/laba6/coder_yn_tb.v {1 {vlog -work work -stats=none C:/Users/antma/DCSA/laba6/coder_yn_tb.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module coder_yn_tb
+
+Top level modules:
+	coder_yn_tb
+
+} {} {}} C:/Users/antma/DCSA/laba6/main.v {1 {vlog -work work -stats=none C:/Users/antma/DCSA/laba6/main.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module main
+
+Top level modules:
+	main
+
+} {} {}} C:/Users/antma/DCSA/laba6/count_div2.v {1 {vlog -work work -stats=none C:/Users/antma/DCSA/laba6/count_div2.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module count_div2
+
+Top level modules:
+	count_div2
+
+} {} {}} C:/Users/antma/DCSA/laba6/coder.v {1 {vlog -work work -stats=none C:/Users/antma/DCSA/laba6/coder.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module coder
+
+Top level modules:
+	coder
+
+} {} {}} C:/Users/antma/DCSA/laba6/cache_fsm.v {1 {vlog -work work -stats=none C:/Users/antma/DCSA/laba6/cache_fsm.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module cache_fsm
+
+Top level modules:
+	cache_fsm
+
+} {} {}} C:/Users/antma/DCSA/laba6/main_tb.v {1 {vlog -work work -stats=none C:/Users/antma/DCSA/laba6/main_tb.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module main_tb
+
+Top level modules:
+	main_tb
+
+} {} {}} C:/Users/antma/DCSA/laba6/count_div2_tb.v {1 {vlog -work work -stats=none C:/Users/antma/DCSA/laba6/count_div2_tb.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module count_div2_tb
+
+Top level modules:
+	count_div2_tb
+
+} {} {}} C:/Users/antma/DCSA/laba6/coder_tb.v {1 {vlog -work work -stats=none C:/Users/antma/DCSA/laba6/coder_tb.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module coder_tb
+
+Top level modules:
+	coder_tb
+
+} {} {}} C:/Users/antma/DCSA/laba6/coder_yn.v {1 {vlog -work work -stats=none C:/Users/antma/DCSA/laba6/coder_yn.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module coder_yn
+
+Top level modules:
+	coder_yn
+
+} {} {}}

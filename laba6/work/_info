@@ -1,0 +1,241 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/intelFPGA/20.1
+vcache_fsm
+Z0 !s110 1796403488
+!i10b 1
+!s100 kQM:aB<<zFz=G?nMTQ4NB0
+Z1 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I5nF34gizGSYAUIOC@gjdT0
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+Z3 dC:/Users/antma/DCSA/laba6
+Z4 w1796401070
+8C:/Users/antma/DCSA/laba6/cache_fsm.v
+FC:/Users/antma/DCSA/laba6/cache_fsm.v
+!i122 0
+L0 1 155
+Z5 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z6 !s108 1796403488.000000
+!s107 C:/Users/antma/DCSA/laba6/cache_fsm.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/antma/DCSA/laba6/cache_fsm.v|
+!i113 1
+Z7 o-work work
+Z8 tCvgOpt 0
+vcache_fsm_tb
+R0
+!i10b 1
+!s100 a80MC?ihOgSKK574@GJeZ3
+R1
+I=k8N2gNA2JIFO7cVZTXh?3
+R2
+R3
+R4
+8C:/Users/antma/DCSA/laba6/cache_fsm_tb.v
+FC:/Users/antma/DCSA/laba6/cache_fsm_tb.v
+!i122 1
+L0 3 63
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/Users/antma/DCSA/laba6/cache_fsm_tb.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/antma/DCSA/laba6/cache_fsm_tb.v|
+!i113 1
+R7
+R8
+vcoder
+Z9 !s110 1796403489
+!i10b 1
+!s100 2K[l;A@n@nb8zP2NbIRjO1
+R1
+I;]A>S9I4?`gX]WGUN]CD01
+R2
+R3
+R4
+8C:/Users/antma/DCSA/laba6/coder.v
+FC:/Users/antma/DCSA/laba6/coder.v
+!i122 2
+L0 1 33
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/Users/antma/DCSA/laba6/coder.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/antma/DCSA/laba6/coder.v|
+!i113 1
+R7
+R8
+vcoder_tb
+R9
+!i10b 1
+!s100 E?C1bIKf2mEbe<XDLk[NC0
+R1
+IjdDUYN`ADT`Z2S5O59@Rb0
+R2
+R3
+R4
+8C:/Users/antma/DCSA/laba6/coder_tb.v
+FC:/Users/antma/DCSA/laba6/coder_tb.v
+!i122 3
+L0 3 17
+R5
+r1
+!s85 0
+31
+Z10 !s108 1796403489.000000
+!s107 C:/Users/antma/DCSA/laba6/coder_tb.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/antma/DCSA/laba6/coder_tb.v|
+!i113 1
+R7
+R8
+vcoder_yn
+R9
+!i10b 1
+!s100 _@DSPnRo@zQjST5Tb`RC32
+R1
+I@GD8RJ;VJ>aQnjo8K:[SZ2
+R2
+R3
+R4
+8C:/Users/antma/DCSA/laba6/coder_yn.v
+FC:/Users/antma/DCSA/laba6/coder_yn.v
+!i122 4
+L0 1 40
+R5
+r1
+!s85 0
+31
+R10
+!s107 C:/Users/antma/DCSA/laba6/coder_yn.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/antma/DCSA/laba6/coder_yn.v|
+!i113 1
+R7
+R8
+vcoder_yn_tb
+R9
+!i10b 1
+!s100 QnQnfOYEbe1nK<7b8<<_j1
+R1
+Iia2ZAYSK6IYPDRM[;@N311
+R2
+R3
+R4
+8C:/Users/antma/DCSA/laba6/coder_yn_tb.v
+FC:/Users/antma/DCSA/laba6/coder_yn_tb.v
+!i122 5
+Z11 L0 3 27
+R5
+r1
+!s85 0
+31
+R10
+!s107 C:/Users/antma/DCSA/laba6/coder_yn_tb.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/antma/DCSA/laba6/coder_yn_tb.v|
+!i113 1
+R7
+R8
+vcount_div2
+R9
+!i10b 1
+!s100 ?d04mOgYD1mK3C=oeG1TX2
+R1
+I?zo0fQN?Yaj4<6@Sl4UaY2
+R2
+R3
+R4
+8C:/Users/antma/DCSA/laba6/count_div2.v
+FC:/Users/antma/DCSA/laba6/count_div2.v
+!i122 6
+L0 1 31
+R5
+r1
+!s85 0
+31
+R10
+!s107 C:/Users/antma/DCSA/laba6/count_div2.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/antma/DCSA/laba6/count_div2.v|
+!i113 1
+R7
+R8
+vcount_div2_tb
+R9
+!i10b 1
+!s100 PJM`I3dZMK]8DP:dD=GWE0
+R1
+I1kR[EjH^[NX[=nU;Y_mYb0
+R2
+R3
+R4
+8C:/Users/antma/DCSA/laba6/count_div2_tb.v
+FC:/Users/antma/DCSA/laba6/count_div2_tb.v
+!i122 7
+R11
+R5
+r1
+!s85 0
+31
+R10
+!s107 C:/Users/antma/DCSA/laba6/count_div2_tb.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/antma/DCSA/laba6/count_div2_tb.v|
+!i113 1
+R7
+R8
+vmain
+R9
+!i10b 1
+!s100 CPM`z_l?3DjKQXg=Lg[<f2
+R1
+I6]IiIHo8V3bD>z`UF7D<[2
+R2
+R3
+R4
+8C:/Users/antma/DCSA/laba6/main.v
+FC:/Users/antma/DCSA/laba6/main.v
+!i122 8
+L0 1 60
+R5
+r1
+!s85 0
+31
+R10
+!s107 C:/Users/antma/DCSA/laba6/main.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/antma/DCSA/laba6/main.v|
+!i113 1
+R7
+R8
+vmain_tb
+R9
+!i10b 1
+!s100 UI_oUQXc33<V69MhA:Aa_3
+R1
+IfQ8NG88iAJGH1@;ILUaJb3
+R2
+R3
+R4
+8C:/Users/antma/DCSA/laba6/main_tb.v
+FC:/Users/antma/DCSA/laba6/main_tb.v
+!i122 9
+L0 3 75
+R5
+r1
+!s85 0
+31
+R10
+!s107 C:/Users/antma/DCSA/laba6/main_tb.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/antma/DCSA/laba6/main_tb.v|
+!i113 1
+R7
+R8

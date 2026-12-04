@@ -27,7 +27,7 @@ module cache_fsm_tb;
 
     initial
     begin
-        // 1. Сброс и страница 2 (строка 0 -> Hit)
+        // 1. line 0 -> Hit
         reset     = 1'b1;
         page_addr = 4'd2;
         #(T * 2);
@@ -36,22 +36,22 @@ module cache_fsm_tb;
         reset = 1'b0;
         repeat (14) @(posedge clk);
 
-        // 2. Страница 4 (строка 15 -> Hit после полного прохода)
+        // 2. line 15 -> Hit
         @(negedge clk);
         page_addr = 4'd4;
         repeat (28) @(posedge clk);
 
-        // 3. Страница 6 (отсутствует в таблице -> Miss)
+        // 3. empty -> Miss
         @(negedge clk);
         page_addr = 4'd6;
         repeat (28) @(posedge clk);
 
-        // 4. Страница 0 (строка 3 -> Hit)
+        // 4. line 3 -> Hit
         @(negedge clk);
         page_addr = 4'd0;
         repeat (18) @(posedge clk);
 
-        // 5. Асинхронный сброс в середине работы
+        // 5. async reset
         @(negedge clk);
         reset = 1'b1;
         #(T * 2);

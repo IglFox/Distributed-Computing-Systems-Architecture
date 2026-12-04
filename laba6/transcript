@@ -1,0 +1,109 @@
+# Compile of cache_fsm.v was successful.
+# Compile of cache_fsm_tb.v was successful.
+# Compile of coder.v was successful.
+# Compile of coder_tb.v was successful.
+# Compile of coder_yn.v was successful.
+# Compile of coder_yn_tb.v was successful.
+# Compile of count_div2.v was successful.
+# Compile of count_div2_tb.v was successful.
+# Compile of main.v was successful.
+# Compile of main_tb.v was successful.
+# 10 compiles, 0 failed with no errors.
+vsim -gui work.coder_yn_tb
+# vsim -gui work.coder_yn_tb 
+# Start time: 19:58:34 on Dec 04,2026
+# Loading work.coder_yn_tb
+# Loading work.coder_yn
+add wave -position insertpoint  \
+sim:/coder_yn_tb/res \
+sim:/coder_yn_tb/seg2 \
+sim:/coder_yn_tb/seg1 \
+sim:/coder_yn_tb/seg0 \
+sim:/coder_yn_tb/i
+run -all
+# ** Note: $stop    : C:/Users/antma/DCSA/laba6/coder_yn_tb.v(26)
+#    Time: 800 ns  Iteration: 0  Instance: /coder_yn_tb
+# Break in Module coder_yn_tb at C:/Users/antma/DCSA/laba6/coder_yn_tb.v line 26
+vsim -gui work.cache_fsm_tb
+# End time: 20:00:20 on Dec 04,2026, Elapsed time: 0:01:46
+# Errors: 0, Warnings: 5
+# vsim -gui work.cache_fsm_tb 
+# Start time: 20:00:20 on Dec 04,2026
+# Loading work.cache_fsm_tb
+# Loading work.cache_fsm
+add wave -position insertpoint  \
+sim:/cache_fsm_tb/T \
+sim:/cache_fsm_tb/clk \
+sim:/cache_fsm_tb/reset \
+sim:/cache_fsm_tb/page_addr \
+sim:/cache_fsm_tb/out_res
+run -all
+# ** Note: $stop    : C:/Users/antma/DCSA/laba6/cache_fsm_tb.v(62)
+#    Time: 2030 ns  Iteration: 1  Instance: /cache_fsm_tb
+# Break in Module cache_fsm_tb at C:/Users/antma/DCSA/laba6/cache_fsm_tb.v line 62
+vsim -gui work.main_tb
+# End time: 20:04:08 on Dec 04,2026, Elapsed time: 0:03:48
+# Errors: 0, Warnings: 1
+# vsim -gui work.main_tb 
+# Start time: 20:04:08 on Dec 04,2026
+# Loading work.main_tb
+# Loading work.main
+# Loading work.count_div2
+# Loading work.cache_fsm
+# Loading work.coder_yn
+# Loading work.coder
+add wave -position insertpoint  \
+sim:/main_tb/N \
+sim:/main_tb/M \
+sim:/main_tb/T \
+sim:/main_tb/clk \
+sim:/main_tb/reset \
+sim:/main_tb/page_addr \
+sim:/main_tb/line_addr \
+sim:/main_tb/hex0 \
+sim:/main_tb/hex1 \
+sim:/main_tb/hex2 \
+sim:/main_tb/hex3 \
+sim:/main_tb/hex4 \
+sim:/main_tb/hex5 \
+sim:/main_tb/clk_slow
+run -all
+# ** Note: $stop    : C:/Users/antma/DCSA/laba6/main_tb.v(74)
+#    Time: 13830 ns  Iteration: 2  Instance: /main_tb
+# Break in Module main_tb at C:/Users/antma/DCSA/laba6/main_tb.v line 74
+vsim -gui work.count_div2_tb
+# ** Error: Îêçí  îòï.
+# 
+#        Unable to replace existing ini file (C:/Users/antma/DCSA/laba6/lab6.mpf).  File can not be renamed.
+# End time: 20:04:50 on Dec 04,2026, Elapsed time: 0:00:42
+# Errors: 1, Warnings: 1
+# vsim -gui work.count_div2_tb 
+# Start time: 20:04:50 on Dec 04,2026
+# Loading work.count_div2_tb
+# Loading work.count_div2
+add wave -position insertpoint  \
+sim:/count_div2_tb/N \
+sim:/count_div2_tb/T \
+sim:/count_div2_tb/M \
+sim:/count_div2_tb/clk \
+sim:/count_div2_tb/sync \
+sim:/count_div2_tb/q
+run -all
+# ** Note: $stop    : C:/Users/antma/DCSA/laba6/count_div2_tb.v(26)
+#    Time: 500 ns  Iteration: 0  Instance: /count_div2_tb
+# Break in Module count_div2_tb at C:/Users/antma/DCSA/laba6/count_div2_tb.v line 26
+vsim -gui work.coder_tb
+# End time: 20:05:30 on Dec 04,2026, Elapsed time: 0:00:40
+# Errors: 0, Warnings: 1
+# vsim -gui work.coder_tb 
+# Start time: 20:05:30 on Dec 04,2026
+# Loading work.coder_tb
+# Loading work.coder
+add wave -position insertpoint  \
+sim:/coder_tb/test_in \
+sim:/coder_tb/test_out \
+sim:/coder_tb/i
+run -all
+# ** Note: $stop    : C:/Users/antma/DCSA/laba6/coder_tb.v(17)
+#    Time: 3200 ns  Iteration: 0  Instance: /coder_tb
+# Break in Module coder_tb at C:/Users/antma/DCSA/laba6/coder_tb.v line 17
